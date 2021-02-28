@@ -7,6 +7,6 @@
 
 ### 0주차 모임 과제
 - [구글 Colab 소개 및 기본 사용법 꿀팁 정리](https://www.youtube.com/watch?v=v19SzGMOd2c) 시청
-- [Beginner's Python Cheat Sheet](/week-0/beginnersPythonCheatSheet.ipynb) 공부하기
-- [Pandas 간단 소개](week-0/intro_to_pandas.ipynb) 공부하기
+- [Beginner's Python Cheat Sheet](https://colab.research.google.com/github/hmok/Tutorials/blob/master/beginnersPythonCheatSheet.ipynb) 공부하기
+- [Pandas 간단 소개](https://colab.research.google.com/notebooks/mlcc/intro_to_pandas.ipynb) 공부하기
 - [PythonDataScienceHandbook](https://github.com/jakevdp/PythonDataScienceHandbook) 살펴보기
