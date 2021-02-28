@@ -12,5 +12,7 @@
 ### 0주차 모임 과제
 - [구글 Colab 소개 및 기본 사용법 꿀팁 정리](https://www.youtube.com/watch?v=v19SzGMOd2c) 시청
 - [Beginner's Python Cheat Sheet](https://colab.research.google.com/github/hmok/Tutorials/blob/master/beginnersPythonCheatSheet.ipynb) 공부하기
+  - [거북이와 달리는 파이썬](https://www.youtube.com/watch?v=bCh6wiQOXuY&list=PLlMkM4tgfjnKTpEpWBIqzWmge8aA0VQpP) - 김성훈 교수님의 파이썬 강의
+    - http://repl.it/ : 강의에 사용된 파이썬 실행 환경
 - [Pandas 간단 소개](https://colab.research.google.com/notebooks/mlcc/intro_to_pandas.ipynb) 공부하기
 - [PythonDataScienceHandbook](https://github.com/jakevdp/PythonDataScienceHandbook) 살펴보기(1주차 예습)
