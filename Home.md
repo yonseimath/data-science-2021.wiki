@@ -2,10 +2,13 @@
 
 ## 참가 멤버 명단
 
-| 이름  | 학번 | 이메일                    | medium                                    | 페이스북                                                            | github                                   |
+| 이름  | 학번 | 이메일                    | Blog                                    | 페이스북                                                            | github                                   |
 |-----|----|------------------------|-------------------------------------------|-----------------------------------------------------------------|------------------------------------------|
+| 김동현 |  |      | [link](https://dscyonsei.tistory.com/)      |                     |       |
+| 김민주 |  |      |       |                     |       |
 | 김예나 | 18 | hffuf7799@gmail.com    | [link](https://medium.com/@hffuf7799)     | [link](https://www.facebook.com/profile.php?id=100005636506960) | [link](https://github.com/yenakim13)     |
 | 노범환 | 16 | bumani82@gmail.com     | [link](https://robomoan.medium.com/)      | [link](https://www.facebook.com/beomhwanroh)                    | [link](https://github.com/robomoan)      |
+| 정인호 | 15 | inhozzzz@naver.com     |       |                     |       |
 
 ## 활동 내용
 
