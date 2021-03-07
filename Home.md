@@ -5,12 +5,13 @@
 | 이름  | 학번 | 이메일                    | Blog                                    | 페이스북                                                            | github                                   |
 |-----|----|------------------------|-------------------------------------------|-----------------------------------------------------------------|------------------------------------------|
 | 김동현 |  |      | [link](https://dscyonsei.tistory.com/)      |                     |       |
-| 김민주 | 17 |      |       |                     | [link](https://github.com/MinJoooo)      |
+| 김민주 | 17 | arinkimxs2@gmail.com     |       |                     | [link](https://github.com/MinJoooo)      |
 | 김예나 | 18 | hffuf7799@gmail.com    | [link](https://medium.com/@hffuf7799)     | [link](https://www.facebook.com/profile.php?id=100005636506960) | [link](https://github.com/yenakim13)     |
 | 노범환 | 16 | bumani82@gmail.com     | [link](https://robomoan.medium.com/)      | [link](https://www.facebook.com/beomhwanroh)                    | [link](https://github.com/robomoan)      |
-| 정인호 | 15 | inhozzzz@naver.com     |       |                     |  [link](https://github.com/inhoblock)     |
-| 김윤수 | 17 |     |       |                     |  [link](https://github.com/ChoiHun84)     |
-| 하지민 | 15 |     |       |                     |  [link](https://github.com/6058ah)     |
+| 정인호 | 15 | inhonanananna@gmail.com     |       |                     |  [link](https://github.com/inhoblock)     |
+| 김윤수 | 17 | dbstn2556@gmail.com    |       |                     |  [link](https://github.com/ChoiHun84)     |
+| 하지민 | 15 | h85590289@gmail.com    |       |                     |  [link](https://github.com/6058ah)     |
+| 이재혁 | 16 | pre70u@gmail.com   |       |                     | [link](https://github.com/LeeJeaHyuk)  |
 
 ## 활동 내용
 
