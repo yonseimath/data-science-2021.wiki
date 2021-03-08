@@ -4,7 +4,6 @@
 
 | 이름  | 학번 | 이메일                    | Blog                                    | 페이스북                                                            | github                                   |
 |-----|----|------------------------|-------------------------------------------|-----------------------------------------------------------------|------------------------------------------|
-| 김동현 |  |      | [link](https://dscyonsei.tistory.com/)      |                     |       |
 | 김민주 | 17 | arinkimxs2@gmail.com     |       |                     | [link](https://github.com/MinJoooo)      |
 | 김예나 | 18 | hffuf7799@gmail.com    | [link](https://medium.com/@hffuf7799)     | [link](https://www.facebook.com/profile.php?id=100005636506960) | [link](https://github.com/yenakim13)     |
 | 노범환 | 16 | bumani82@gmail.com     | [link](https://robomoan.medium.com/)      | [link](https://www.facebook.com/beomhwanroh)                    | [link](https://github.com/robomoan)      |
