@@ -12,6 +12,7 @@
 | 김윤수 | 17 | dbstn2556@gmail.com    |       |                     |  [link](https://github.com/ChoiHun84)     |
 | 하지민 | 15 | h85590289@gmail.com    |       |                     |  [link](https://github.com/6058ah)     |
 | 이재혁 | 16 | pre70u@gmail.com   |       |                     | [link](https://github.com/LeeJeaHyuk)  |
+| 조서연 | 18 | tjdus139593@gmail.com   |       |                     | [link](https://github.com/seoyeon0223)  |
 
 ## 활동 내용
 
