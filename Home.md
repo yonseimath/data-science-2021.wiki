@@ -21,3 +21,9 @@
     - http://repl.it/ : 강의에 사용된 파이썬 실행 환경
 - [Pandas 간단 소개](https://colab.research.google.com/notebooks/mlcc/intro_to_pandas.ipynb) 공부하기
 - [PythonDataScienceHandbook](https://github.com/jakevdp/PythonDataScienceHandbook) 살펴보기(1주차 예습)
+
+### 1주차 스터디
+수요일
+- 혼자 공부하는 머신러닝 + 딥러닝 챕터1, 챕터2 (발표자 : 정인호)
+  - [ppt](https://github.com/yonseimath/data-science-2021/blob/main/week-1%203.10%20ch1%2Cch2.pdf)
+  - [script](https://github.com/yonseimath/data-science-2021/blob/main/week-1%203.10%20ch1%2Cch2%20script.pdf)
