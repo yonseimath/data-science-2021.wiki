@@ -23,7 +23,10 @@
 - [PythonDataScienceHandbook](https://github.com/jakevdp/PythonDataScienceHandbook) 살펴보기(1주차 예습)
 
 ### 1주차 스터디
-수요일
-- 혼자 공부하는 머신러닝 + 딥러닝 챕터1, 챕터2 (발표자 : 정인호)
-  - [ppt](https://github.com/yonseimath/data-science-2021/blob/main/week-1%203.10%20ch1%2Cch2.pdf)
+#### 수요일 (3월 10일)
+- 정인호 - [혼자 공부하는 머신러닝 + 딥러닝 챕터1, 챕터2](https://github.com/yonseimath/data-science-2021/blob/main/week-1%203.10%20ch1%2Cch2.pdf)
   - [script](https://github.com/yonseimath/data-science-2021/blob/main/week-1%203.10%20ch1%2Cch2%20script.pdf)
+#### 일요일 (3월 14일)
+- 노범환 - [혼자 공부하는 머신러닝 + 딥러닝 챕터3](https://github.com/robomoan/Data_Science_Study/blob/main/혼공머신%203장%20발표%20자료.pdf)
+  - [소스 코드](https://github.com/robomoan/Data_Science_Study/blob/main/hg_ml_ch3.ipynb)
+  - [수식 증명](https://github.com/robomoan/Data_Science_Study/blob/main/혼공머신%203장%20수식%20증명.pdf)
