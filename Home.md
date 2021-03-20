@@ -30,3 +30,7 @@
 - 노범환 - [혼자 공부하는 머신러닝 + 딥러닝 챕터3](https://github.com/robomoan/Data_Science_Study/blob/main/혼공머신%203장%20발표%20자료.pdf)
   - [소스 코드](https://github.com/robomoan/Data_Science_Study/blob/main/hg_ml_ch3.ipynb)
   - [수식 증명](https://github.com/robomoan/Data_Science_Study/blob/main/혼공머신%203장%20수식%20증명.pdf)
+
+#### 목요일 (3월 18일)
+- 김윤수 - [혼자 공부하는 머신러닝 + 딥러닝 챕터4-1](https://github.com/ChoiHun84/Logistic-regression/issues/1)
+- 하지민 - [혼자 공부하는 머신러닝 + 딥러닝 챕터4-2](https://github.com/6058ah/DataScienceStudy)
