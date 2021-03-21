@@ -34,3 +34,6 @@
 #### 목요일 (3월 18일)
 - 김윤수 - [혼자 공부하는 머신러닝 + 딥러닝 챕터4-1](https://github.com/ChoiHun84/Logistic-regression/issues/1)
 - 하지민 - [혼자 공부하는 머신러닝 + 딥러닝 챕터4-2](https://github.com/6058ah/DataScienceStudy)
+
+#### 일요일 (3월 21일)
+- 정인호 - [혼자 공부하는 머신러닝 + 딥러닝 챕터 5](https://github.com/inhoblock/Data_science-Study/blob/main/%ED%98%BC%EA%B3%B5%EB%A8%B8%EC%8B%A0%20%EC%B1%95%ED%84%B05.pdf)
