@@ -36,4 +36,5 @@
 - 하지민 - [혼자 공부하는 머신러닝 + 딥러닝 챕터4-2](https://github.com/6058ah/DataScienceStudy)
 
 #### 일요일 (3월 21일)
-- 정인호 - [혼자 공부하는 머신러닝 + 딥러닝 챕터 5](https://github.com/inhoblock/Data_science-Study/blob/main/%ED%98%BC%EA%B3%B5%EB%A8%B8%EC%8B%A0%20%EC%B1%95%ED%84%B05.pdf)
+- 이재혁 - [혼자 공부하는 머신러닝 + 딥러닝 챕터5-1,5-2](https://github.com/LeeJeaHyuk/colab-sync-practice/blob/main/%ED%98%BC%EC%9E%90%20%EA%B3%B5%EB%B6%80%ED%95%98%EB%8A%94%20%EB%A8%B8%EC%8B%A0%EB%9F%AC%EB%8B%9D5-1%2C5-2.pdf)
+- 정인호 - [혼자 공부하는 머신러닝 + 딥러닝 챕터5](https://github.com/inhoblock/Data_science-Study/blob/main/%ED%98%BC%EA%B3%B5%EB%A8%B8%EC%8B%A0%20%EC%B1%95%ED%84%B05.pdf)
