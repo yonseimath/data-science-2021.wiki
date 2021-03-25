@@ -22,19 +22,29 @@
 - [Pandas 간단 소개](https://colab.research.google.com/notebooks/mlcc/intro_to_pandas.ipynb) 공부하기
 - [PythonDataScienceHandbook](https://github.com/jakevdp/PythonDataScienceHandbook) 살펴보기(1주차 예습)
 
-### 1주차 스터디
-#### 수요일 (3월 10일)
+### 스터디
+#### 3월 10일 수요일
 - 정인호 - [혼자 공부하는 머신러닝 + 딥러닝 챕터1, 챕터2](https://github.com/yonseimath/data-science-2021/blob/main/week-1%203.10%20ch1%2Cch2.pdf)
   - [script](https://github.com/yonseimath/data-science-2021/blob/main/week-1%203.10%20ch1%2Cch2%20script.pdf)
-#### 일요일 (3월 14일)
+#### 3월 14일 일요일
 - 노범환 - [혼자 공부하는 머신러닝 + 딥러닝 챕터3](https://github.com/robomoan/Data_Science_Study/blob/main/혼공머신%203장%20발표%20자료.pdf)
   - [소스 코드](https://github.com/robomoan/Data_Science_Study/blob/main/hg_ml_ch3.ipynb)
   - [수식 증명](https://github.com/robomoan/Data_Science_Study/blob/main/혼공머신%203장%20수식%20증명.pdf)
 
-#### 목요일 (3월 18일)
+#### 3월 18일 목요일
 - 김윤수 - [혼자 공부하는 머신러닝 + 딥러닝 챕터4-1](https://github.com/ChoiHun84/Logistic-regression/issues/1)
 - 하지민 - [혼자 공부하는 머신러닝 + 딥러닝 챕터4-2](https://github.com/6058ah/DataScienceStudy)
+  - [소스 코드](https://github.com/6058ah/DataScienceStudy/blob/master/Chapter4_2_확률적경사하강법.ipynb)
+#### 3월 21일 일요일
+- 이재혁 - [혼자 공부하는 머신러닝 + 딥러닝 챕터5-1,5-2](https://github.com/LeeJeaHyuk/colab-sync-practice/blob/main/혼자%20공부하는%20머신러닝5-1%2C5-2.pdf)
+- 정인호 - [혼자 공부하는 머신러닝 + 딥러닝 챕터5](https://github.com/inhoblock/Data_science-Study/blob/main/혼공머신%20챕터5.pdf)
 
-#### 일요일 (3월 21일)
-- 이재혁 - [혼자 공부하는 머신러닝 + 딥러닝 챕터5-1,5-2](https://github.com/LeeJeaHyuk/colab-sync-practice/blob/main/%ED%98%BC%EC%9E%90%20%EA%B3%B5%EB%B6%80%ED%95%98%EB%8A%94%20%EB%A8%B8%EC%8B%A0%EB%9F%AC%EB%8B%9D5-1%2C5-2.pdf)
-- 정인호 - [혼자 공부하는 머신러닝 + 딥러닝 챕터5](https://github.com/inhoblock/Data_science-Study/blob/main/%ED%98%BC%EA%B3%B5%EB%A8%B8%EC%8B%A0%20%EC%B1%95%ED%84%B05.pdf)
+#### 3월 25일 목요일
+- 김윤수 - 혼자 공부하는 머신러닝 + 딥러닝 챕터6-1
+- 하지민 - 혼자 공부하는 머신러닝 + 딥러닝 챕터6-2
+  - [소스 코드](https://github.com/6058ah/DataScienceStudy/blob/master/chapter6K_평균.ipynb)
+- 노범환 - [혼자 공부하는 머신러닝 + 딥러닝 챕터6-3](https://github.com/robomoan/Data_Science_Study/blob/main/혼공머신%206-3%20발표%20자료.pdf)
+  - [소스 코드](https://github.com/robomoan/Data_Science_Study/blob/main/hg_ml_ch6.ipynb)
+#### 3월 28일 일요일
+- 정인호 - 선형대수 복습
+  - Strang 교수님의 [Linear Algebra](https://www.youtube.com/playlist?list=PLE7DDD91010BC51F8) 강의 [15강](https://www.youtube.com/watch?v=Y_Ac6KiQ1t0)(최소제곱법), [21강](https://www.youtube.com/watch?v=cdZnhQjJu4I)(고유값과 고유벡터), [29강](https://www.youtube.com/watch?v=vF7eyJ2g3kU)(특이값분해(SVD)) 내용 정리
