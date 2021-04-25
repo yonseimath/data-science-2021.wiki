@@ -49,3 +49,9 @@
 - 정인호 - 선형대수 복습
   - Strang 교수님의 [Linear Algebra](https://www.youtube.com/playlist?list=PLE7DDD91010BC51F8) 강의 [15강](https://www.youtube.com/watch?v=Y_Ac6KiQ1t0)(최소제곱법), [21강](https://www.youtube.com/watch?v=cdZnhQjJu4I)(고유값과 고유벡터), [29강](https://www.youtube.com/watch?v=vF7eyJ2g3kU)(특이값분해(SVD)) 내용 정리
   - [ppt](https://github.com/inhoblock/Data_science-Study/blob/main/%EC%84%A0%ED%98%95%EB%8C%80%EC%88%98%20%EB%B0%9C%ED%91%9C.pdf)
+
+#### 4월 25일 일요일
+- 노범환 - [로지스틱 회귀 복습]
+  - ppt
+- 정인호 - [경사 하강법 복습]
+  - [ppt](https://github.com/inhoblock/Data_science-Study/blob/main/%ED%99%95%EB%A5%A0%EC%A0%81%20%EA%B2%BD%EC%82%AC%20%ED%95%98%EA%B0%95%EB%B2%95.pdf)
