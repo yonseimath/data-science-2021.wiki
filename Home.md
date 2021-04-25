@@ -52,6 +52,6 @@
 
 #### 4월 25일 일요일
 - 노범환 - [로지스틱 회귀 복습]
-  - ppt
+  - [ppt](https://github.com/robomoan/Data_Science_Study/blob/main/%ED%98%BC%EA%B3%B5%EB%A8%B8%EC%8B%A0%204-1%20%EB%B0%9C%ED%91%9C%20%EC%9E%90%EB%A3%8C.pdf)
 - 정인호 - [경사 하강법 복습]
   - [ppt](https://github.com/inhoblock/Data_science-Study/blob/main/%ED%99%95%EB%A5%A0%EC%A0%81%20%EA%B2%BD%EC%82%AC%20%ED%95%98%EA%B0%95%EB%B2%95.pdf)
