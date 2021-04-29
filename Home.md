@@ -22,7 +22,7 @@
 - [Pandas 간단 소개](https://colab.research.google.com/notebooks/mlcc/intro_to_pandas.ipynb) 공부하기
 - [PythonDataScienceHandbook](https://github.com/jakevdp/PythonDataScienceHandbook) 살펴보기(1주차 예습)
 
-### 스터디
+### 1학기 전반기 스터디
 #### 3월 10일 수요일
 - 정인호 - [혼자 공부하는 머신러닝 + 딥러닝 챕터1, 챕터2](https://github.com/yonseimath/data-science-2021/blob/main/week-1%203.10%20ch1%2Cch2.pdf)
   - [script](https://github.com/yonseimath/data-science-2021/blob/main/week-1%203.10%20ch1%2Cch2%20script.pdf)
@@ -50,8 +50,11 @@
   - Strang 교수님의 [Linear Algebra](https://www.youtube.com/playlist?list=PLE7DDD91010BC51F8) 강의 [15강](https://www.youtube.com/watch?v=Y_Ac6KiQ1t0)(최소제곱법), [21강](https://www.youtube.com/watch?v=cdZnhQjJu4I)(고유값과 고유벡터), [29강](https://www.youtube.com/watch?v=vF7eyJ2g3kU)(특이값분해(SVD)) 내용 정리
   - [ppt](https://github.com/inhoblock/Data_science-Study/blob/main/%EC%84%A0%ED%98%95%EB%8C%80%EC%88%98%20%EB%B0%9C%ED%91%9C.pdf)
 
+### 1학기 후반기 스터디
 #### 4월 25일 일요일
-- 노범환 - [로지스틱 회귀 복습]
-  - [ppt](https://github.com/robomoan/Data_Science_Study/blob/main/%ED%98%BC%EA%B3%B5%EB%A8%B8%EC%8B%A0%204-1%20%EB%B0%9C%ED%91%9C%20%EC%9E%90%EB%A3%8C.pdf)
-- 정인호 - [경사 하강법 복습]
-  - [ppt](https://github.com/inhoblock/Data_science-Study/blob/main/%ED%99%95%EB%A5%A0%EC%A0%81%20%EA%B2%BD%EC%82%AC%20%ED%95%98%EA%B0%95%EB%B2%95.pdf)
+- 노범환 - [혼자 공부하는 머신러닝 + 딥러닝 챕터4-1 복습](https://github.com/robomoan/Data_Science_Study/blob/main/%ED%98%BC%EA%B3%B5%EB%A8%B8%EC%8B%A0%204-1%20%EB%B0%9C%ED%91%9C%20%EC%9E%90%EB%A3%8C.pdf)
+- 정인호 - [혼자 공부하는 머신러닝 + 딥러닝 챕터4-1 복습](https://github.com/inhoblock/Data_science-Study/blob/main/%ED%99%95%EB%A5%A0%EC%A0%81%20%EA%B2%BD%EC%82%AC%20%ED%95%98%EA%B0%95%EB%B2%95.pdf)
+
+#### 4월 29일 목요일
+ - 이재혁 - 혼자 공부하는 머신러닝 + 딥러닝 챕터7-1, 7-2
+ - 노범환 - [혼자 공부하는 머신러닝 + 딥러닝 챕터7-3](https://github.com/robomoan/Data_Science_Study/blob/main/%ED%98%BC%EA%B3%B5%EB%A8%B8%EC%8B%A0%207-3%20%EB%B0%9C%ED%91%9C%20%EC%9E%90%EB%A3%8C.pdf)
