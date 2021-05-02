@@ -60,5 +60,5 @@
  - 노범환 - [혼자 공부하는 머신러닝 + 딥러닝 챕터7-3](https://github.com/robomoan/Data_Science_Study/blob/main/%ED%98%BC%EA%B3%B5%EB%A8%B8%EC%8B%A0%207-3%20%EB%B0%9C%ED%91%9C%20%EC%9E%90%EB%A3%8C.pdf)
 
 #### 5월 2일 일요일
- - 하지민 - 혼자 공부하는 머신러닝 + 딥러닝 챕터8-1
+ - 하지민 - [혼자 공부하는 머신러닝 + 딥러닝 챕터8-1](https://github.com/6058ah/DataScienceStudy/blob/master/cnn.pptx)
  - 정인호 - [혼자 공부하는 머신러닝 + 딥러닝 챕터8-2, 8-3](https://github.com/inhoblock/Data_science-Study/blob/main/%ED%98%BC%EA%B3%B5%EB%A8%B8%EC%8B%A0%20%EC%B1%95%ED%84%B08.pdf)
