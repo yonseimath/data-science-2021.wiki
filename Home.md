@@ -66,3 +66,6 @@
 #### 5월 6일 목요일
 - 노범환 - [혼자 공부하는 머신러닝 + 딥러닝 챕터9-1](https://github.com/robomoan/Data_Science_Study/blob/main/%ED%98%BC%EA%B3%B5%EB%A8%B8%EC%8B%A0%209-1%20%EB%B0%9C%ED%91%9C%EC%9E%90%EB%A3%8C.pdf)
 - 김윤수 - [혼자 공부하는 머신러닝 + 딥러닝 챕터9-2, 9-3](https://github.com/ChoiHun84/Data-Science-Study/blob/main/%ED%86%A0%ED%81%B0%2C%20%EB%8B%A8%EC%96%B4%20%EC%9E%84%EB%B2%A0%EB%94%A9%2C%20LSTM.pdf)
+
+#### 5월 9일 일요일
+- 정인호 - [혼자 공부하는 머신러닝 챕터7 복습](https://github.com/inhoblock/Data_science-Study/blob/main/%EC%9D%B8%EA%B3%B5%EC%8B%A0%EA%B2%BD%EB%A7%9D.pdf)
