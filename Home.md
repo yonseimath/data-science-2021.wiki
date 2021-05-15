@@ -69,3 +69,8 @@
 
 #### 5월 9일 일요일
 - 정인호 - [혼자 공부하는 머신러닝 챕터7 복습](https://github.com/inhoblock/Data_science-Study/blob/main/%EC%9D%B8%EA%B3%B5%EC%8B%A0%EA%B2%BD%EB%A7%9D.pdf)
+
+#### 5월 13일 목요일
+- 김윤수 - 혼자 공부하는 머신러닝 챕터8 복습
+- 노범환 - 혼자 공부하는 머신러닝 챕터8 복습
+- 하지민 - [개인 프로젝트 소개]
