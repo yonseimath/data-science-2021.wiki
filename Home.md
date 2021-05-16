@@ -5,12 +5,12 @@
 | 이름  | 학번 | 이메일                    | Blog                                    | 페이스북                                                            | github                                   |
 |-----|----|------------------------|-------------------------------------------|-----------------------------------------------------------------|------------------------------------------|
 | 김민주 | 17 | arinkimxs2@gmail.com     |       |                     | [link](https://github.com/MinJoooo)      |
-| 노범환 | 16 | bumani82@gmail.com     | [link](https://robomoan.medium.com/)      | [link](https://www.facebook.com/beomhwanroh)                    | [link](https://github.com/robomoan)      |
-| 정인호 | 15 | inhonanananna@gmail.com     | [link](https://inhozzzz.tistory.com/)      |                     |  [link](https://github.com/inhoblock)     |
 | 김윤수 | 17 | dbstn2556@gmail.com    |       |                     |  [link](https://github.com/ChoiHun84)     |
-| 하지민 | 15 | h85590289@gmail.com    |       |                     |  [link](https://github.com/6058ah)     |
+| 노범환 | 16 | bumani82@gmail.com     | [link](https://robomoan.medium.com/)      | [link](https://www.facebook.com/beomhwanroh)                    | [link](https://github.com/robomoan)      |
 | 이재혁 | 16 | pre70u@gmail.com   |       |                     | [link](https://github.com/LeeJeaHyuk)  |
+| 정인호 | 15 | inhonanananna@gmail.com     | [link](https://inhozzzz.tistory.com/)      |                     |  [link](https://github.com/inhoblock)     |
 | 조서연 | 18 | tjdus139593@gmail.com   |       |                     | [link](https://github.com/seoyeon0223)  |
+| 하지민 | 15 | h85590289@gmail.com    |       |                     |  [link](https://github.com/6058ah)     |
 
 ## 활동 내용
 
