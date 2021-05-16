@@ -24,26 +24,26 @@
 
 ### 1학기 전반기 스터디
 #### 3월 10일 수요일
-- 정인호 - [혼자 공부하는 머신러닝 + 딥러닝 챕터1, 챕터2](https://github.com/yonseimath/data-science-2021/blob/main/week-1%203.10%20ch1%2Cch2.pdf)
+- 정인호 - [혼자 공부하는 머신러닝 + 딥러닝 챕터1, 챕터2](https://github.com/yonseimath/data-science-2021/blob/main/week-1%203.10%20ch1%2Cch2.pdf) (데이터 전처리, K-최근접 이웃 분류)
   - [script](https://github.com/yonseimath/data-science-2021/blob/main/week-1%203.10%20ch1%2Cch2%20script.pdf)
 #### 3월 14일 일요일
-- 노범환 - [혼자 공부하는 머신러닝 + 딥러닝 챕터3](https://github.com/robomoan/Data_Science_Study/blob/main/혼공머신%203장%20발표%20자료.pdf)
+- 노범환 - [혼자 공부하는 머신러닝 + 딥러닝 챕터3](https://github.com/robomoan/Data_Science_Study/blob/main/혼공머신%203장%20발표%20자료.pdf) (K-최근접 이웃 회귀, 선형 회귀, 규제)
   - [소스 코드](https://github.com/robomoan/Data_Science_Study/blob/main/hg_ml_ch3.ipynb)
   - [수식 증명](https://github.com/robomoan/Data_Science_Study/blob/main/혼공머신%203장%20수식%20증명.pdf)
 
 #### 3월 18일 목요일
-- 김윤수 - [혼자 공부하는 머신러닝 + 딥러닝 챕터4-1](https://github.com/ChoiHun84/Data-Science-Study/blob/main/%EB%A1%9C%EC%A7%80%EC%8A%A4%ED%8B%B1%20%ED%9A%8C%EA%B7%80.pdf)
-- 하지민 - [혼자 공부하는 머신러닝 + 딥러닝 챕터4-2](https://github.com/6058ah/DataScienceStudy/blob/master/%ED%99%95%EB%A5%A0%EC%A0%81%EA%B2%BD%EC%82%AC%ED%95%98%EA%B0%95%EB%B2%95.pdf)
+- 김윤수 - [혼자 공부하는 머신러닝 + 딥러닝 챕터4-1](https://github.com/ChoiHun84/Data-Science-Study/blob/main/%EB%A1%9C%EC%A7%80%EC%8A%A4%ED%8B%B1%20%ED%9A%8C%EA%B7%80.pdf) (로지스틱 회귀)
+- 하지민 - [혼자 공부하는 머신러닝 + 딥러닝 챕터4-2](https://github.com/6058ah/DataScienceStudy/blob/master/%ED%99%95%EB%A5%A0%EC%A0%81%EA%B2%BD%EC%82%AC%ED%95%98%EA%B0%95%EB%B2%95.pdf) (확률적 경사 하강법)
   - [소스 코드](https://github.com/6058ah/DataScienceStudy/blob/master/Chapter4_2_확률적경사하강법.ipynb)
 #### 3월 21일 일요일
-- 이재혁 - [혼자 공부하는 머신러닝 + 딥러닝 챕터5-1,5-2](https://github.com/LeeJeaHyuk/colab-sync-practice/blob/main/혼자%20공부하는%20머신러닝5-1%2C5-2.pdf)
-- 정인호 - [혼자 공부하는 머신러닝 + 딥러닝 챕터5](https://github.com/inhoblock/Data_science-Study/blob/main/혼공머신%20챕터5.pdf)
+- 이재혁 - [혼자 공부하는 머신러닝 + 딥러닝 챕터5-1,5-2](https://github.com/LeeJeaHyuk/colab-sync-practice/blob/main/혼자%20공부하는%20머신러닝5-1%2C5-2.pdf) (결정 트리, 교차 검증과 그리드 서치)
+- 정인호 - [혼자 공부하는 머신러닝 + 딥러닝 챕터5](https://github.com/inhoblock/Data_science-Study/blob/main/혼공머신%20챕터5.pdf) (트리와 앙상블)
 
 #### 3월 25일 목요일
-- 김윤수 - 혼자 공부하는 머신러닝 + 딥러닝 챕터6-1
-- 하지민 - [혼자 공부하는 머신러닝 + 딥러닝 챕터6-2](https://github.com/6058ah/DataScienceStudy/blob/master/K-%ED%8F%89%EA%B7%A0%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98.pdf)
+- 김윤수 - 혼자 공부하는 머신러닝 + 딥러닝 챕터6-1 (군집 알고리즘)
+- 하지민 - [혼자 공부하는 머신러닝 + 딥러닝 챕터6-2](https://github.com/6058ah/DataScienceStudy/blob/master/K-%ED%8F%89%EA%B7%A0%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98.pdf) (K-평균)
   - [소스 코드](https://github.com/6058ah/DataScienceStudy/blob/master/chapter6K_평균.ipynb)
-- 노범환 - [혼자 공부하는 머신러닝 + 딥러닝 챕터6-3](https://github.com/robomoan/Data_Science_Study/blob/main/혼공머신%206-3%20발표%20자료.pdf)
+- 노범환 - [혼자 공부하는 머신러닝 + 딥러닝 챕터6-3](https://github.com/robomoan/Data_Science_Study/blob/main/혼공머신%206-3%20발표%20자료.pdf) (주성분 분석)
   - [소스 코드](https://github.com/robomoan/Data_Science_Study/blob/main/hg_ml_ch6.ipynb)
 #### 3월 28일 일요일
 - 정인호 - 선형대수 복습
@@ -52,25 +52,28 @@
 
 ### 1학기 후반기 스터디
 #### 4월 25일 일요일
-- 노범환 - [혼자 공부하는 머신러닝 + 딥러닝 챕터4-1 복습](https://github.com/robomoan/Data_Science_Study/blob/main/%ED%98%BC%EA%B3%B5%EB%A8%B8%EC%8B%A0%204-1%20%EB%B0%9C%ED%91%9C%20%EC%9E%90%EB%A3%8C.pdf)
-- 정인호 - [혼자 공부하는 머신러닝 + 딥러닝 챕터4-2 복습](https://github.com/inhoblock/Data_science-Study/blob/main/%ED%99%95%EB%A5%A0%EC%A0%81%20%EA%B2%BD%EC%82%AC%20%ED%95%98%EA%B0%95%EB%B2%95.pdf)
+- 노범환 - [혼자 공부하는 머신러닝 + 딥러닝 챕터4-1 복습](https://github.com/robomoan/Data_Science_Study/blob/main/%ED%98%BC%EA%B3%B5%EB%A8%B8%EC%8B%A0%204-1%20%EB%B0%9C%ED%91%9C%20%EC%9E%90%EB%A3%8C.pdf) (크로스 엔트로피 비용함수)
+- 정인호 - [혼자 공부하는 머신러닝 + 딥러닝 챕터4-2 복습](https://github.com/inhoblock/Data_science-Study/blob/main/%ED%99%95%EB%A5%A0%EC%A0%81%20%EA%B2%BD%EC%82%AC%20%ED%95%98%EA%B0%95%EB%B2%95.pdf) (확률적 경사 하강법)
 
 #### 4월 29일 목요일
-- 이재혁 - 혼자 공부하는 머신러닝 + 딥러닝 챕터7-1, 7-2
-- 노범환 - [혼자 공부하는 머신러닝 + 딥러닝 챕터7-3](https://github.com/robomoan/Data_Science_Study/blob/main/%ED%98%BC%EA%B3%B5%EB%A8%B8%EC%8B%A0%207-3%20%EB%B0%9C%ED%91%9C%20%EC%9E%90%EB%A3%8C.pdf)
+- 이재혁 - 혼자 공부하는 머신러닝 + 딥러닝 챕터7-1, 7-2 (인공 신경망, 심층 신경망)
+- 노범환 - [혼자 공부하는 머신러닝 + 딥러닝 챕터7-3](https://github.com/robomoan/Data_Science_Study/blob/main/%ED%98%BC%EA%B3%B5%EB%A8%B8%EC%8B%A0%207-3%20%EB%B0%9C%ED%91%9C%20%EC%9E%90%EB%A3%8C.pdf) (신경망 모델 훈련)
 
 #### 5월 2일 일요일
-- 하지민 - [혼자 공부하는 머신러닝 + 딥러닝 챕터8-1](https://github.com/6058ah/DataScienceStudy/blob/master/cnn.pdf)
-- 정인호 - [혼자 공부하는 머신러닝 + 딥러닝 챕터8-2, 8-3](https://github.com/inhoblock/Data_science-Study/blob/main/%ED%98%BC%EA%B3%B5%EB%A8%B8%EC%8B%A0%20%EC%B1%95%ED%84%B08.pdf)
+- 하지민 - [혼자 공부하는 머신러닝 + 딥러닝 챕터8-1](https://github.com/6058ah/DataScienceStudy/blob/master/cnn.pdf) (합성곱 신경망의 구성요소)
+- 정인호 - [혼자 공부하는 머신러닝 + 딥러닝 챕터8-2, 8-3](https://github.com/inhoblock/Data_science-Study/blob/main/%ED%98%BC%EA%B3%B5%EB%A8%B8%EC%8B%A0%20%EC%B1%95%ED%84%B08.pdf) (합성곱 신경망 활용: 이미지 분류, 시각화)
 
 #### 5월 6일 목요일
-- 노범환 - [혼자 공부하는 머신러닝 + 딥러닝 챕터9-1](https://github.com/robomoan/Data_Science_Study/blob/main/%ED%98%BC%EA%B3%B5%EB%A8%B8%EC%8B%A0%209-1%20%EB%B0%9C%ED%91%9C%EC%9E%90%EB%A3%8C.pdf)
-- 김윤수 - [혼자 공부하는 머신러닝 + 딥러닝 챕터9-2, 9-3](https://github.com/ChoiHun84/Data-Science-Study/blob/main/%ED%86%A0%ED%81%B0%2C%20%EB%8B%A8%EC%96%B4%20%EC%9E%84%EB%B2%A0%EB%94%A9%2C%20LSTM.pdf)
+- 노범환 - [혼자 공부하는 머신러닝 + 딥러닝 챕터9-1](https://github.com/robomoan/Data_Science_Study/blob/main/%ED%98%BC%EA%B3%B5%EB%A8%B8%EC%8B%A0%209-1%20%EB%B0%9C%ED%91%9C%EC%9E%90%EB%A3%8C.pdf) (순환 신경망 개념)
+- 김윤수 - [혼자 공부하는 머신러닝 + 딥러닝 챕터9-2, 9-3](https://github.com/ChoiHun84/Data-Science-Study/blob/main/%ED%86%A0%ED%81%B0%2C%20%EB%8B%A8%EC%96%B4%20%EC%9E%84%EB%B2%A0%EB%94%A9%2C%20LSTM.pdf) (순환 신경망 활용: 토큰, 단어 임베딩)
 
 #### 5월 9일 일요일
-- 정인호 - [혼자 공부하는 머신러닝 챕터7 복습](https://github.com/inhoblock/Data_science-Study/blob/main/%EC%9D%B8%EA%B3%B5%EC%8B%A0%EA%B2%BD%EB%A7%9D.pdf)
+- 정인호 - [혼자 공부하는 머신러닝 챕터7 복습](https://github.com/inhoblock/Data_science-Study/blob/main/%EC%9D%B8%EA%B3%B5%EC%8B%A0%EA%B2%BD%EB%A7%9D.pdf) (인공 신경망 개념 정리)
 
 #### 5월 13일 목요일
-- 김윤수 - 혼자 공부하는 머신러닝 챕터8 복습
-- 노범환 - 혼자 공부하는 머신러닝 챕터8 복습
-- 하지민 - [딥러닝과_텍스트마이닝을_통한_ETF_매매 - 개인 프로젝트 소개](https://github.com/6058ah/BusinessCapstone/blob/master/%EB%94%A5%EB%9F%AC%EB%8B%9D%EA%B3%BC_%ED%85%8D%EC%8A%A4%ED%8A%B8%EB%A7%88%EC%9D%B4%EB%8B%9D%EC%9D%84_%ED%86%B5%ED%95%9C_ETF_%EB%A7%A4%EB%A7%A4.ipynb)
+- 김윤수 - 혼자 공부하는 머신러닝 챕터8 복습 (CNN 개념 정리)
+- 노범환 - [혼자 공부하는 머신러닝 챕터8 복습](https://github.com/robomoan/Data_Science_Study/blob/main/Backpropagation%20%EB%B0%9C%ED%91%9C%EC%9E%90%EB%A3%8C.pdf) (Back propagation과 chain rule)
+
+#### 5월 16일 일요일
+- 정인호 - 혼자 공부하는 머신러닝 챕터9 복습 (RNN 개념 정리, LSTM과 GRU의 원리)
+- 하지민 - [개인 프로젝트: 딥러닝과 텍스트마이닝을 통한 ETF매매 해설](https://github.com/6058ah/BusinessCapstone/blob/master/%EB%94%A5%EB%9F%AC%EB%8B%9D%EA%B3%BC_%ED%85%8D%EC%8A%A4%ED%8A%B8%EB%A7%88%EC%9D%B4%EB%8B%9D%EC%9D%84_%ED%86%B5%ED%95%9C_ETF_%EB%A7%A4%EB%A7%A4.ipynb)
