@@ -75,5 +75,5 @@
 - 노범환 - [혼자 공부하는 머신러닝 챕터8 복습](https://github.com/robomoan/Data_Science_Study/blob/main/Backpropagation%20%EB%B0%9C%ED%91%9C%EC%9E%90%EB%A3%8C.pdf) (Back propagation과 chain rule)
 
 #### 5월 16일 일요일
-- 정인호 - 혼자 공부하는 머신러닝 챕터9 복습 (RNN 개념 정리, LSTM과 GRU의 원리)
+- 정인호 - [혼자 공부하는 머신러닝 챕터9 복습 (RNN 개념 정리, LSTM과 GRU의 원리)](https://github.com/inhoblock/Data_science-Study/blob/main/RNN.pdf)
 - 하지민 - [개인 프로젝트: 딥러닝과 텍스트마이닝을 통한 ETF매매 해설](https://github.com/6058ah/BusinessCapstone/blob/master/%EB%94%A5%EB%9F%AC%EB%8B%9D%EA%B3%BC_%ED%85%8D%EC%8A%A4%ED%8A%B8%EB%A7%88%EC%9D%B4%EB%8B%9D%EC%9D%84_%ED%86%B5%ED%95%9C_ETF_%EB%A7%A4%EB%A7%A4.ipynb)
