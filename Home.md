@@ -79,7 +79,8 @@
 - 하지민 - [개인 프로젝트: 딥러닝과 텍스트마이닝을 통한 ETF매매 해설](https://github.com/6058ah/BusinessCapstone/blob/master/%EB%94%A5%EB%9F%AC%EB%8B%9D%EA%B3%BC_%ED%85%8D%EC%8A%A4%ED%8A%B8%EB%A7%88%EC%9D%B4%EB%8B%9D%EC%9D%84_%ED%86%B5%ED%95%9C_ETF_%EB%A7%A4%EB%A7%A4.ipynb)
 
 #### 5월 20일 목요일
-- 이재혁 - 핸즈온 머신러닝 챕터1 한눈에 보는 머신러닝
+- 이재혁 - 핸즈온 머신러닝 챕터1 (한눈에 보는 머신러닝)
 
 #### 5월 23일 일요일
-- 노범환 - 핸즈온 머신러닝 챕터2 머신러닝 처음부터 끝까지
+- 노범환 - 핸즈온 머신러닝 챕터2 (머신러닝 처음부터 끝까지)
+   - [발표 자료](https://github.com/robomoan/Data_Science_Study/blob/main/Handson_ML/%ED%95%B8%EC%A6%88%EC%98%A8%202%EC%9E%A5%20%EB%B0%9C%ED%91%9C%EC%9E%90%EB%A3%8C.pdf), [소스 코드](https://github.com/robomoan/Data_Science_Study/blob/main/Handson_ML/handson_ml_2.ipynb)
