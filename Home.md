@@ -14,6 +14,8 @@
 
 ## 활동 내용
 
+## [스터디 유튜브 채널](https://www.youtube.com/channel/UCjpbDKONAwFdKCVtpuIOe9g)
+
 ### 0주차 모임 과제
 - [구글 Colab 소개 및 기본 사용법 꿀팁 정리](https://www.youtube.com/watch?v=v19SzGMOd2c) 시청
 - [Beginner's Python Cheat Sheet](https://colab.research.google.com/github/hmok/Tutorials/blob/master/beginnersPythonCheatSheet.ipynb) 공부하기
