@@ -12,9 +12,10 @@
 | 조서연 | 18 | tjdus139593@gmail.com   |       |                     | [link](https://github.com/seoyeon0223)  |
 | 하지민 | 15 | h85590289@gmail.com    |       |                     |  [link](https://github.com/6058ah)     |
 
-## 활동 내용
-
 ## [스터디 유튜브 채널](https://www.youtube.com/channel/UCjpbDKONAwFdKCVtpuIOe9g)
+
+
+## 활동 내용
 
 ### 0주차 모임 과제
 - [구글 Colab 소개 및 기본 사용법 꿀팁 정리](https://www.youtube.com/watch?v=v19SzGMOd2c) 시청
