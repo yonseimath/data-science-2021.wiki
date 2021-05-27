@@ -84,3 +84,6 @@
 #### 5월 23일 일요일
 - 노범환 - 핸즈온 머신러닝 챕터2 (머신러닝 처음부터 끝까지)
    - [발표 자료](https://github.com/robomoan/Data_Science_Study/blob/main/Handson_ML/%ED%95%B8%EC%A6%88%EC%98%A8%202%EC%9E%A5%20%EB%B0%9C%ED%91%9C%EC%9E%90%EB%A3%8C.pdf), [소스 코드](https://github.com/robomoan/Data_Science_Study/blob/main/Handson_ML/handson_ml_2.ipynb)
+
+#### 5월 28일 목요일
+- 정인호 - [딥러닝 이모저모](https://github.com/inhoblock/Data-science_Study-hansonmachine/blob/main/Optimization.pdf)
