@@ -12,7 +12,7 @@
 | 조서연 | 18 | tjdus139593@gmail.com   |       |                     | [link](https://github.com/seoyeon0223)  |
 | 하지민 | 15 | h85590289@gmail.com    |       |                     |  [link](https://github.com/6058ah)     |
 
-## [스터디 유튜브 채널](https://www.youtube.com/channel/UCjpbDKONAwFdKCVtpuIOe9g)
+ -  [스터디 유튜브 채널](https://www.youtube.com/channel/UCjpbDKONAwFdKCVtpuIOe9g)
 
 
 ## 활동 내용
@@ -74,7 +74,7 @@
 - 정인호 - [혼자 공부하는 머신러닝 챕터7 복습](https://github.com/inhoblock/Data_science-Study/blob/main/%EC%9D%B8%EA%B3%B5%EC%8B%A0%EA%B2%BD%EB%A7%9D.pdf) (인공 신경망 개념 정리)
 
 #### 5월 13일 목요일
-- 김윤수 - 혼자 공부하는 머신러닝 챕터8 복습 (CNN 개념 정리)
+- 김윤수 - [혼자 공부하는 머신러닝 챕터8 복습](https://github.com/ChoiHun84/Data-Science-Study/blob/main/%ED%95%A9%EC%84%B1%EA%B3%B1%20%EC%8B%A0%EA%B2%BD%EB%A7%9D.pdf) (CNN 개념 정리)
 - 노범환 - [혼자 공부하는 머신러닝 챕터8 복습](https://github.com/robomoan/Data_Science_Study/blob/main/Backpropagation%20%EB%B0%9C%ED%91%9C%EC%9E%90%EB%A3%8C.pdf) (Back propagation과 chain rule)
 
 #### 5월 16일 일요일
@@ -88,5 +88,8 @@
 - 노범환 - 핸즈온 머신러닝 챕터2 (머신러닝 처음부터 끝까지)
    - [발표 자료](https://github.com/robomoan/Data_Science_Study/blob/main/Handson_ML/%ED%95%B8%EC%A6%88%EC%98%A8%202%EC%9E%A5%20%EB%B0%9C%ED%91%9C%EC%9E%90%EB%A3%8C.pdf), [소스 코드](https://github.com/robomoan/Data_Science_Study/blob/main/Handson_ML/handson_ml_2.ipynb)
 
-#### 5월 28일 목요일
+#### 5월 27일 목요일
 - 정인호 - [딥러닝 이모저모](https://github.com/inhoblock/Data-science_Study-hansonmachine/blob/main/Optimization.pdf)
+
+#### 5월 30일 일요일
+ - 김윤수 - [핸즈온 머신러닝 챕터3](https://github.com/ChoiHun84/Data-Science-Study/blob/main/%EB%B6%84%EB%A5%98%20%EB%AA%A8%EB%8D%B8%EC%9D%98%20%EC%84%B1%EB%8A%A5%20%EC%B8%A1%EC%A0%95.pdf) (분류 모델의 성능 측정)
