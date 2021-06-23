@@ -93,3 +93,6 @@
 
 #### 5월 30일 일요일
  - 김윤수 - [핸즈온 머신러닝 챕터3](https://github.com/ChoiHun84/Data-Science-Study/blob/main/%EB%B6%84%EB%A5%98%20%EB%AA%A8%EB%8D%B8%EC%9D%98%20%EC%84%B1%EB%8A%A5%20%EC%B8%A1%EC%A0%95.pdf) (분류 모델의 성능 측정)
+
+#### 6월 23일 수요일
+ - 정인호 - [핸즈온 머신러닝 챕터4 자유토론 자료](https://github.com/inhoblock/Data-science_Study-hansonmachine/blob/main/Chapter4-%20%EC%A0%95%EB%A6%AC.pdf)
