@@ -98,3 +98,6 @@
 ### 여름방학 스터디
 #### 6월 23일 수요일
  - 정인호 - [핸즈온 머신러닝 챕터4 자유토론 자료](https://github.com/inhoblock/Data-science_Study-hansonmachine/blob/main/Chapter4-%20%EC%A0%95%EB%A6%AC.pdf) (모델 훈련)
+
+#### 6월 27일 일요일
+ - 정인호 - [핸즈온 머신러닝 챕터4-2](https://github.com/inhoblock/Data-science_Study-hansonmachine/blob/main/Chapter4%20%EB%B0%9C%ED%91%9C.pdf)
