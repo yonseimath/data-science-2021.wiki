@@ -7,7 +7,7 @@
 | 김민주 | 17 | arinkimxs2@gmail.com     |       |                     | [link](https://github.com/MinJoooo)      |
 | 김윤수 | 17 | dbstn2556@gmail.com    |       |                     |  [link](https://github.com/ChoiHun84)     |
 | 노범환 | 16 | bumani82@gmail.com     | [link](https://robomoan.medium.com/)      | [link](https://www.facebook.com/beomhwanroh)                    | [link](https://github.com/robomoan)      |
-| 박영현 | 17 |    |       |                     |   |
+| 박영현 | 17 | pyh2908@gmail.com |       |                     | [link](https://github.com/young-hyun-park)  |
 | 이재혁 | 16 | pre70u@gmail.com   |       |                     | [link](https://github.com/LeeJeaHyuk)  |
 | 정인호 | 15 | inhonanananna@gmail.com     | [link](https://inhozzzz.tistory.com/)      |                     |  [link](https://github.com/inhoblock)     |
 | 조서연 | 18 | tjdus139593@gmail.com   |       |                     | [link](https://github.com/seoyeon0223)  |
@@ -97,4 +97,4 @@
 
 ### 여름방학 스터디
 #### 6월 23일 수요일
- - 정인호 - [핸즈온 머신러닝 챕터4 자유토론 자료](https://github.com/inhoblock/Data-science_Study-hansonmachine/blob/main/Chapter4-%20%EC%A0%95%EB%A6%AC.pdf)
+ - 정인호 - [핸즈온 머신러닝 챕터4 자유토론 자료](https://github.com/inhoblock/Data-science_Study-hansonmachine/blob/main/Chapter4-%20%EC%A0%95%EB%A6%AC.pdf) (모델 훈련)
