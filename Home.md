@@ -101,3 +101,6 @@
 
 #### 6월 27일 일요일
  - 정인호 - [핸즈온 머신러닝 챕터4-2](https://github.com/inhoblock/Data-science_Study-hansonmachine/blob/main/Chapter4%20%EB%B0%9C%ED%91%9C.pdf)
+
+#### 6월 30일 수요일
+ - 정인호 - [SVM 이론](https://github.com/inhoblock/Data-science_Study-hansonmachine/blob/main/SVM.pdf)
