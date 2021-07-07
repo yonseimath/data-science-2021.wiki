@@ -100,7 +100,12 @@
  - 정인호 - [핸즈온 머신러닝 챕터4 자유토론 자료](https://github.com/inhoblock/Data-science_Study-hansonmachine/blob/main/Chapter4-%20%EC%A0%95%EB%A6%AC.pdf) (모델 훈련)
 
 #### 6월 27일 일요일
- - 정인호 - [핸즈온 머신러닝 챕터4-2](https://github.com/inhoblock/Data-science_Study-hansonmachine/blob/main/Chapter4%20%EB%B0%9C%ED%91%9C.pdf)
+ - 하지민 - 핸즈온 머신러닝 챕터 4-1 (선형회귀, 경사하강법, 다항회귀)
+ - 정인호 - [핸즈온 머신러닝 챕터 4-2](https://github.com/inhoblock/Data-science_Study-hansonmachine/blob/main/Chapter4%20%EB%B0%9C%ED%91%9C.pdf) (학습곡선, 규제, 로지스틱 회귀)
 
 #### 6월 30일 수요일
  - 정인호 - [SVM 이론](https://github.com/inhoblock/Data-science_Study-hansonmachine/blob/main/SVM.pdf)
+
+#### 7월 4일 일요일
+ - 노범환 - [핸즈온 머신러닝 챕터 5](https://github.com/robomoan/Data_Science_Study/blob/main/Handson_ML/%ED%95%B8%EC%A6%88%EC%98%A8%205%EC%9E%A5%20%EB%B0%9C%ED%91%9C%EC%9E%90%EB%A3%8C.pdf) (SVM)
+ - 이재혁 - 핸즈온 머신러닝 챕터 6 (결정 트리)
