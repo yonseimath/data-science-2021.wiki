@@ -60,7 +60,7 @@
 - 정인호 - [혼자 공부하는 머신러닝 + 딥러닝 챕터4-2 복습](https://github.com/inhoblock/Data_science-Study/blob/main/%ED%99%95%EB%A5%A0%EC%A0%81%20%EA%B2%BD%EC%82%AC%20%ED%95%98%EA%B0%95%EB%B2%95.pdf) (확률적 경사 하강법)
 
 #### 4월 29일 목요일
-- 이재혁 - 혼자 공부하는 머신러닝 + 딥러닝 챕터7-1, 7-2 (인공 신경망, 심층 신경망)
+- 이재혁 - [혼자 공부하는 머신러닝 + 딥러닝 챕터7-1, 7-2](https://github.com/LeeJeaHyuk/study/issues/2) (인공 신경망, 심층 신경망)
 - 노범환 - [혼자 공부하는 머신러닝 + 딥러닝 챕터7-3](https://github.com/robomoan/Data_Science_Study/blob/main/%ED%98%BC%EA%B3%B5%EB%A8%B8%EC%8B%A0%207-3%20%EB%B0%9C%ED%91%9C%20%EC%9E%90%EB%A3%8C.pdf) (신경망 모델 훈련)
 
 #### 5월 2일 일요일
@@ -108,4 +108,4 @@
 
 #### 7월 4일 일요일
  - 노범환 - [핸즈온 머신러닝 챕터 5](https://github.com/robomoan/Data_Science_Study/blob/main/Handson_ML/%ED%95%B8%EC%A6%88%EC%98%A8%205%EC%9E%A5%20%EB%B0%9C%ED%91%9C%EC%9E%90%EB%A3%8C.pdf) (SVM)
- - 이재혁 - 핸즈온 머신러닝 챕터 6 (결정 트리)
+ - 이재혁 - [핸즈온 머신러닝 챕터 6](https://github.com/LeeJeaHyuk/study/issues/3) (결정 트리)
