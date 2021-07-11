@@ -109,3 +109,7 @@
 #### 7월 4일 일요일
  - 노범환 - [핸즈온 머신러닝 챕터 5](https://github.com/robomoan/Data_Science_Study/blob/main/Handson_ML/%ED%95%B8%EC%A6%88%EC%98%A8%205%EC%9E%A5%20%EB%B0%9C%ED%91%9C%EC%9E%90%EB%A3%8C.pdf) (SVM)
  - 이재혁 - [핸즈온 머신러닝 챕터 6](https://github.com/LeeJeaHyuk/study/issues/3) (결정 트리)
+
+#### 7월 11일 일요일
+ - 정인호 - 핸즈온 머신러닝 챕터 7 (앙상블 학습, 랜덤포레스트)
+ - 김윤수 - [핸즈온 머신러닝 챕터 8](https://github.com/ChoiHun84/Data-Science-Study/blob/main/%EC%B0%A8%EC%9B%90%20%EC%B6%95%EC%86%8C.pdf) (차원 축소)
