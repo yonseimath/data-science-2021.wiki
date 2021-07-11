@@ -111,5 +111,5 @@
  - 이재혁 - [핸즈온 머신러닝 챕터 6](https://github.com/LeeJeaHyuk/study/issues/3) (결정 트리)
 
 #### 7월 11일 일요일
- - 정인호 - 핸즈온 머신러닝 챕터 7 (앙상블 학습, 랜덤포레스트)
+ - 정인호 - [핸즈온 머신러닝 챕터 7 (앙상블 학습, 랜덤포레스트)](https://github.com/inhoblock/Data-science_Study-hansonmachine/blob/main/Ensemble%20Learning.pdf)
  - 김윤수 - [핸즈온 머신러닝 챕터 8](https://github.com/ChoiHun84/Data-Science-Study/blob/main/%EC%B0%A8%EC%9B%90%20%EC%B6%95%EC%86%8C.pdf) (차원 축소)
