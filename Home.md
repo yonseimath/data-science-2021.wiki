@@ -117,3 +117,7 @@
 #### 7월 18일 일요일
  - 하지민 - 핸즈온 머신러닝 챕터 9-1 (군집)
  - 노범환 - [핸즈온 머신러닝 챕터 9-2](https://github.com/robomoan/Data_Science_Study/blob/main/Handson_ML/%ED%95%B8%EC%A6%88%EC%98%A8%209-2%EC%9E%A5%20%EB%B0%9C%ED%91%9C%EC%9E%90%EB%A3%8C.pdf) (가우시안 혼합 모델)
+
+#### 8월 1일 일요일
+  - 이재혁 - [핸즈온 머신러닝 챕터 11-1, 11-2](https://github.com/LeeJeaHyuk/study/issues/4) (초기화 전략, 활성화 함수, 배치 정규화, 전이학습)
+  - 정인호 - 핸즈온 머신러닝 챕터 11-3, 11-4 (고속 옵티마이저, 규제)
