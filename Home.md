@@ -120,4 +120,4 @@
 
 #### 8월 1일 일요일
   - 이재혁 - [핸즈온 머신러닝 챕터 11-1, 11-2](https://github.com/LeeJeaHyuk/study/issues/4) (초기화 전략, 활성화 함수, 배치 정규화, 전이학습)
-  - 정인호 - 핸즈온 머신러닝 챕터 11-3, 11-4 (고속 옵티마이저, 규제)
+  - 정인호 - [핸즈온 머신러닝 챕터 11-3, 11-4](https://github.com/inhoblock/Data-science_Study-hansonmachine/blob/main/Chapter11%20%EB%B0%9C%ED%91%9C.pdf) (고속 옵티마이저, 규제)
