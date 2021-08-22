@@ -125,3 +125,6 @@
 #### 8월 15일 일요일
   - 하지민 - 핸즈온 머신러닝 챕터 12-1, 12-2, 12-3 (텐서플로 저수준 API, 사용자 정의 모델·알고리즘)
   - 노범환 - [핸즈온 머신러닝 챕터 12-3, 12-4](https://github.com/robomoan/Data_Science_Study/blob/main/Handson_ML/%ED%95%B8%EC%A6%88%EC%98%A8%2012-2%EC%9E%A5%20%EB%B0%9C%ED%91%9C%20%EC%9E%90%EB%A3%8C.pdf) (사용자 정의 모델·알고리즘, 텐서플로 함수와 그래프)
+
+#### 8월 22일 일요일
+  - 정인호 - [핸즈온 머신러닝 챕터 13](https://github.com/inhoblock/Data-science_Study-hansonmachine/blob/main/Chapter13.pptx) (텐서플로에서 데이터 적재와 전처리하기)
