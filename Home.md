@@ -128,3 +128,12 @@
 
 #### 8월 22일 일요일
   - 정인호 - [핸즈온 머신러닝 챕터 13](https://github.com/inhoblock/Data-science_Study-hansonmachine/blob/main/Chapter13-pdf.pdf) (텐서플로에서 데이터 적재와 전처리하기)
+
+#### 8월 29일 일요일
+ - 이재혁 - 핸즈온 머신러닝 챕터 14-4 (CNN 구조, 인셉션 모듈, ResNet)
+ - 하지민 - 핸즈온 머신러닝 챕터 14-5~11 (케라스 CNN 구현, 컴퓨터 비전)
+
+### 2학기 전반기 스터디
+#### 9월 5일 일요일
+ - 정인호 - 핸즈온 머신러닝 챕터 15-1, 15-2, 15-3 (RNN motivation, 구조, 훈련 및 예측)
+ - 노범환 - [핸즈온 머신러닝 챕터 15-4](https://github.com/robomoan/Data_Science_Study/blob/main/Handson_ML/%ED%95%B8%EC%A6%88%EC%98%A8%2015-4%EC%9E%A5%20%EB%B0%9C%ED%91%9C%EC%9E%90%EB%A3%8C.pdf) (긴 시퀀스 처리, LSTM, GRU, WAVENET)
