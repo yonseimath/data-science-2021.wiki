@@ -138,5 +138,11 @@
  - 정인호 - [핸즈온 머신러닝 챕터 15-1, 15-2, 15-3](https://github.com/inhoblock/Data-science_Study-hansonmachine/blob/main/Chapter15-rnn.pdf) (RNN motivation, 구조, 훈련 및 예측)
  - 노범환 - [핸즈온 머신러닝 챕터 15-4](https://github.com/robomoan/Data_Science_Study/blob/main/Handson_ML/%ED%95%B8%EC%A6%88%EC%98%A8%2015-4%EC%9E%A5%20%EB%B0%9C%ED%91%9C%EC%9E%90%EB%A3%8C.pdf) (긴 시퀀스 처리, LSTM, GRU, WAVENET)
 
+#### 9월 19일 일요일
+ - 이재혁 - 핸즈온 머신러닝 챕터 16-1, 2 (Char-RNN, 감성분석)
+
 #### 9월 26일 일요일
- - 정인호 - [핸즈온 머신러닝 챕터16](https://github.com/inhoblock/Data-science_Study-hansonmachine/blob/main/Chapter16%20-%20Transformer.pdf) (Attention, Transformer)
+ - 정인호 - [핸즈온 머신러닝 챕터 16-3~5](https://github.com/inhoblock/Data-science_Study-hansonmachine/blob/main/Chapter16%20-%20Transformer.pdf) (Attention, Transformer)
+
+#### 10월 3일 일요일
+ - 노범환 - [핸즈온 머신러닝 챕터 17-1~7](https://github.com/robomoan/Data_Science_Study/blob/main/Handson_ML/%ED%95%B8%EC%A6%88%EC%98%A8%2017-1%EC%9E%A5%20%EB%B0%9C%ED%91%9C%20%EC%9E%90%EB%A3%8C.pdf) (오토인코더)
