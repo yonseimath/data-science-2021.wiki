@@ -146,3 +146,6 @@
 
 #### 10월 3일 일요일
  - 노범환 - [핸즈온 머신러닝 챕터 17-1~7](https://github.com/robomoan/Data_Science_Study/blob/main/Handson_ML/%ED%95%B8%EC%A6%88%EC%98%A8%2017-1%EC%9E%A5%20%EB%B0%9C%ED%91%9C%20%EC%9E%90%EB%A3%8C.pdf) (오토인코더)
+
+#### 10월 24일 일요일
+ - 정인호 - [핸즈온 머신러닝 챕터 17](https://github.com/inhoblock/Data-science_Study-hansonmachine/blob/main/Chapter17-Autoencoder-%EB%B3%80%ED%99%98%EB%90%A8.pdf) (VAE, GAN)
