@@ -9,7 +9,7 @@
 | 노범환 | 16 | bumani82@gmail.com     | [link](https://robomoan.medium.com/)      | [link](https://www.facebook.com/beomhwanroh)                    | [link](https://github.com/robomoan)      |
 | 박영현 | 17 | pyh2908@gmail.com |       |                     | [link](https://github.com/young-hyun-park)  |
 | 이재혁 | 16 | pre70u@gmail.com   |       |                     | [link](https://github.com/LeeJeaHyuk)  |
-| 정인호 | 15 | inhonanananna@gmail.com     | [link](https://inhozzzz.tistory.com/)      |                     |  [link](https://github.com/inhoblock)     |
+| 정인호 | 15 | inhonanananna@gmail.com     | [link](https://inhopp.github.io)      |                     |  [link](https://github.com/inhoblock)     |
 | 조서연 | 18 | tjdus139593@gmail.com   |       |                     | [link](https://github.com/seoyeon0223)  |
 | 하지민 | 15 | h85590289@gmail.com    |       |                     |  [link](https://github.com/6058ah)     |
 
